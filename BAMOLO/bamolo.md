@@ -4,7 +4,8 @@
 
 ![alt](cathyBAMOLOc.jpeg)
 
-Registration will open for BAMOLO 2027 in spring 2027.  
+Registration will open for BAMOLO 2027 in spring 2027.  To get email updates (including an alert when registration is starting), add your email to our [mailing list](https://forms.gle/uk6tus8tYFVwvq8Y8), and we will send you more information periodically.  
+
 
 # Mark your calendars for  June 6, 2027!
 
@@ -19,4 +20,3 @@ Here is some basic information about BAMOLO 2026. To see the 2026 problems and t
 
 For more information, including a schedule and FAQs, go [here](more-info.md).
 
-If you want to stay in touch without registering,  add your email to our [mailing list](https://forms.gle/uk6tus8tYFVwvq8Y8), and we will send you more information periodically.  
