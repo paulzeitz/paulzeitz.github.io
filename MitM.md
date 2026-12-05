@@ -1,2 +1,2 @@
 
-<embed src="MitM/TIP-report-big.pdf" type="application/pdf" width="100%" height="600px" />
+[VIEW PDF](MitM/TIP-report-big.pdf)
